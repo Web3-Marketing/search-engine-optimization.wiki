@@ -75,31 +75,6 @@ We welcome **contributions from the Web3 community!** If you'd like to help impr
 
 ---
 
-## 📂 **How to Download & Upload This Wiki**
-
-### **🔴 If You Need to Replace an Existing Wiki**  
-1. **Go to your GitHub repository** where the Wiki is hosted.  
-2. **Navigate to the "Wiki" tab** in the repository.  
-3. In the **Wiki settings** (⚙️), look for an option to **disable the Wiki**.  
-4. **Disable and then re-enable the Wiki** to start fresh.  
-
-### **🟢 Upload the New Wiki via GitHub Wiki Editor**  
-1. **Click "New Page"** in your Wiki.  
-2. **Paste the Markdown content** from this README file.  
-3. **Click "Save Page"** to update your Wiki.  
-
-### **📤 Upload via GitHub CLI (Advanced Users)**  
-```sh
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.wiki.git
-cd YOUR-REPOSITORY.wiki
-echo "# Web0x Web3 SEO Wiki" > Web3-SEO.md
-git add Web3-SEO.md
-git commit -m "Added Web3 SEO Wiki"
-git push origin main
-```
-
----
-
 ## 🚀 **Start Optimizing Your Web3 Project Today!**
 
 If you have any questions, feel free to **open an issue** or **submit a pull request**. Happy optimizing! 🚀
@@ -107,6 +82,6 @@ If you have any questions, feel free to **open an issue** or **submit a pull req
 ---
 
 ### **📢 Need Web3 SEO Services?**  
-Contact **Web0x LLC** for professional Web3 marketing, token SEO, and blockchain content strategies. 🎯
+Contact **Web0x LLC https://web0x.ai** for professional Web3 marketing, token SEO, and blockchain content strategies. 🎯
 
 ---
